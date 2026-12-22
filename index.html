@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma educativa para prevenção de golpes virtuais, com linguagem simples e quiz interativo.">
+  <title>Segurança Digital para Todos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="container">
+      <p class="selo">Atividade Extensionista II · UNINTER</p>
+      <h1>Segurança Digital para Todos</h1>
+      <p class="subtitulo">Aprenda a reconhecer golpes virtuais e a se proteger na internet, com linguagem simples e exemplos do dia a dia.</p>
+      <nav aria-label="Navegação principal">
+        <a href="#golpes">Golpes mais comuns</a>
+        <a href="#protecao">Como se proteger</a>
+        <a href="#caiu">Se você cair em um golpe</a>
+        <a href="#quiz">Fazer o quiz</a>
+      </nav>
+      <div class="acessibilidade" aria-label="Opções de acessibilidade">
+        <button type="button" id="aumentar-fonte">Aumentar a letra</button>
+        <button type="button" id="diminuir-fonte">Diminuir a letra</button>
+        <button type="button" id="alto-contraste" aria-pressed="false">Alto contraste</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <section aria-labelledby="titulo-alerta" class="alerta">
+      <h2 id="titulo-alerta">Regra de ouro</h2>
+      <p>Se alguém pedir dinheiro, código ou senha com urgência, <strong>pare, respire e confirme por outro caminho</strong>. Golpista gosta de pressa. Banco, governo e empresas sérias não pedem sua senha nem código por mensagem.</p>
+    </section>
+
+    <section id="golpes" aria-labelledby="titulo-golpes">
+      <h2 id="titulo-golpes">Golpes mais comuns</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Golpe do Pix</h3>
+          <p>A pessoa se passa por um parente ou amigo dizendo que trocou de número e pede um Pix urgente.</p>
+          <p><strong>Como reconhecer:</strong> número novo, pressa e pedido de dinheiro.</p>
+          <p><strong>O que fazer:</strong> ligue para o número antigo da pessoa e confirme antes de pagar.</p>
+        </article>
+        <article class="card">
+          <h3>WhatsApp clonado</h3>
+          <p>O golpista pede o código que chegou por SMS e toma conta do seu WhatsApp.</p>
+          <p><strong>Como reconhecer:</strong> pedido de código de verificação.</p>
+          <p><strong>O que fazer:</strong> nunca passe esse código para ninguém.</p>
+        </article>
+        <article class="card">
+          <h3>Link falso</h3>
+          <p>Mensagem promete prêmio, desconto ou diz que sua conta será bloqueada, com um link para clicar.</p>
+          <p><strong>Como reconhecer:</strong> promessa boa demais ou ameaça urgente.</p>
+          <p><strong>O que fazer:</strong> não clique. Entre no aplicativo ou site oficial digitando o endereço você mesmo.</p>
+        </article>
+        <article class="card">
+          <h3>Falso atendente do banco</h3>
+          <p>Alguém liga dizendo ser do banco e pede senha, código ou para instalar um aplicativo.</p>
+          <p><strong>Como reconhecer:</strong> pedido de senha ou instalação de aplicativo.</p>
+          <p><strong>O que fazer:</strong> desligue e ligue para o número oficial atrás do seu cartão.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="protecao" aria-labelledby="titulo-protecao">
+      <h2 id="titulo-protecao">Como se proteger</h2>
+      <ul class="lista">
+        <li>Use senhas diferentes e difíceis de adivinhar.</li>
+        <li>Ative a verificação em duas etapas no WhatsApp, e-mail e banco.</li>
+        <li>Nunca compartilhe códigos recebidos por SMS.</li>
+        <li>Desconfie de mensagens com urgência, prêmio ou ameaça.</li>
+        <li>Confira o nome de quem vai receber antes de confirmar um Pix.</li>
+        <li>Mantenha o celular e os aplicativos atualizados.</li>
+      </ul>
+    </section>
+
+    <section id="caiu" aria-labelledby="titulo-caiu">
+      <h2 id="titulo-caiu">Se você cair em um golpe</h2>
+      <ol class="lista">
+        <li>Ligue imediatamente para o seu banco e peça o bloqueio.</li>
+        <li>Troque suas senhas principais.</li>
+        <li>Guarde prints das conversas e comprovantes.</li>
+        <li>Faça um boletim de ocorrência, que pode ser online.</li>
+        <li>Avise familiares e amigos para não caírem no mesmo golpe.</li>
+      </ol>
+    </section>
+
+    <section id="quiz" aria-labelledby="titulo-quiz">
+      <h2 id="titulo-quiz">Quiz: você reconhece o golpe?</h2>
+      <p>Responda às perguntas e veja na hora se acertou.</p>
+      <div id="quiz-box" class="quiz-box" aria-live="polite"></div>
+      <p id="quiz-progresso" class="progresso"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Projeto educativo desenvolvido na Atividade Extensionista II — Análise e Desenvolvimento de Sistemas, UNINTER.</p>
+      <p>Conteúdo de orientação geral. Em caso de golpe, procure seu banco e a polícia.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
