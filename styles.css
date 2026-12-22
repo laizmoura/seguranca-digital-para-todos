@@ -79,6 +79,13 @@ body.alto-contraste .card h3 { color: var(--primaria); }
 .quiz-opcoes button { text-align: left; }
 .feedback { font-weight: bold; margin-top: 1rem; }
 .progresso { font-weight: bold; }
+.botao-link {
+  display: inline-block; font-weight: bold; text-decoration: none;
+  background: var(--primaria); color: #ffffff;
+  border: 2px solid var(--primaria); border-radius: .75rem;
+  padding: .8rem 1.2rem; min-height: 52px;
+}
+.botao-link:hover, .botao-link:focus-visible { outline: 3px solid var(--primaria); outline-offset: 2px; }
 footer {
   border-top: 2px solid var(--borda);
   padding: 1.5rem 0 2rem;
